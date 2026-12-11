@@ -1,0 +1,67 @@
+:root {
+  --emerald: #102D29;
+  --dark-green: #253A35;
+  --gold: #C5A66A;
+  --ivory: #F6F3EA;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--ivory);
+  color: var(--emerald);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: var(--emerald);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+  margin: 1rem 0 1.25rem;
+}
+
+p { font-size: 1.1rem; color: #2b3b36; }
+
+.card {
+  background: #fff;
+  border: 1px solid #e6e0d2;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.status {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  font-family: ui-monospace, monospace;
+  font-size: 0.9rem;
+  color: #2b3b36;
+  white-space: pre-wrap;
+}
+
+code {
+  background: #efeadb;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
